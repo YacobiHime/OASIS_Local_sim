@@ -1,0 +1,210 @@
+
+==================== 【📝 AI要約レポート】 ====================
+⚠️ 要約の生成に失敗しました: name 'ollama_model' is not defined
+============================================================
+
+【📱 投稿タイムライン (スレッド表示)】
+（投稿はまだありません）
+
+
+【🤖 エージェント行動ログ (最新20件)】
+┌────────────────────────────────────────
+│ ⏰ Time: 0 | 👤 User: 91
+│ ⚡ Action: sign_up
+│ 📄 Info:
+│    {
+│      "name": "user91",
+│      "user_name": null,
+│      "bio": "genocide funder (American tax payer) || Mr Green Tea and the Big Steepers || uwu woo woo"
+│    }
+└────────────────────────────────────────
+┌────────────────────────────────────────
+│ ⏰ Time: 0 | 👤 User: 92
+│ ⚡ Action: sign_up
+│ 📄 Info:
+│    {
+│      "name": "user92",
+│      "user_name": null,
+│      "bio": "Read at your own risk"
+│    }
+└────────────────────────────────────────
+┌────────────────────────────────────────
+│ ⏰ Time: 0 | 👤 User: 93
+│ ⚡ Action: sign_up
+│ 📄 Info:
+│    {
+│      "name": "user93",
+│      "user_name": null,
+│      "bio": "Technology news, reviews, opinions and issues."
+│    }
+└────────────────────────────────────────
+┌────────────────────────────────────────
+│ ⏰ Time: 0 | 👤 User: 94
+│ ⚡ Action: sign_up
+│ 📄 Info:
+│    {
+│      "name": "user94",
+│      "user_name": null,
+│      "bio": "Curious, kind, learning. I don’t need a knight in shining armour; I am the knight in shining armour #dogmom  #Kdrama #psychology #slowtravel"
+│    }
+└────────────────────────────────────────
+┌────────────────────────────────────────
+│ ⏰ Time: 0 | 👤 User: 95
+│ ⚡ Action: sign_up
+│ 📄 Info:
+│    {
+│      "name": "user95",
+│      "user_name": null,
+│      "bio": "Techie. Cloud, security, SaaS, mobile. Performance is everything. CMO at Catchpoint. Personal account @gerardodada. Tweets are are my own. #ATX #performance"
+│    }
+└────────────────────────────────────────
+┌────────────────────────────────────────
+│ ⏰ Time: 0 | 👤 User: 96
+│ ⚡ Action: sign_up
+│ 📄 Info:
+│    {
+│      "name": "user96",
+│      "user_name": null,
+│      "bio": "Computer Science Graduate | Gadget geek | Space enthusiast | Coffee addict | Basketball Lover... RETWEETS ARE NOT ENDORSEMENTS!"
+│    }
+└────────────────────────────────────────
+┌────────────────────────────────────────
+│ ⏰ Time: 0 | 👤 User: 97
+│ ⚡ Action: sign_up
+│ 📄 Info:
+│    {
+│      "name": "user97",
+│      "user_name": null,
+│      "bio": "Sales Senior Recruiter @Cisco #recruiting #sourcing #recruitmentmarketing #employerbranding #HRtech #AI/ML My tweets, not Cisco's"
+│    }
+└────────────────────────────────────────
+┌────────────────────────────────────────
+│ ⏰ Time: 0 | 👤 User: 98
+│ ⚡ Action: sign_up
+│ 📄 Info:
+│    {
+│      "name": "user98",
+│      "user_name": null,
+│      "bio": "Responsabile comunicazione @bolognawelcome, @nexacenter alumnus, clown"
+│    }
+└────────────────────────────────────────
+┌────────────────────────────────────────
+│ ⏰ Time: 0 | 👤 User: 99
+│ ⚡ Action: sign_up
+│ 📄 Info:
+│    {
+│      "name": "user99",
+│      "user_name": null,
+│      "bio": "Diletante y tal. Fui aprendiz de economista. Modelo fitness retirado. Quejumbres y jeremiadas. Creo cosas, hago cosas."
+│    }
+└────────────────────────────────────────
+┌────────────────────────────────────────
+│ ⏰ Time: 0 | 👤 User: 100
+│ ⚡ Action: sign_up
+│ 📄 Info:
+│    {
+│      "name": "user100",
+│      "user_name": null,
+│      "bio": "Music that doesn't suck, sports fan, tech geek, other random interests. Keep your pronouns/delusion. See a therapist."
+│    }
+└────────────────────────────────────────
+┌────────────────────────────────────────
+│ ⏰ Time: 0 | 👤 User: 101
+│ ⚡ Action: sign_up
+│ 📄 Info:
+│    {
+│      "name": "user101",
+│      "user_name": null,
+│      "bio": "I bad pass them all ****"
+│    }
+└────────────────────────────────────────
+┌────────────────────────────────────────
+│ ⏰ Time: 0 | 👤 User: 102
+│ ⚡ Action: sign_up
+│ 📄 Info:
+│    {
+│      "name": "user102",
+│      "user_name": null,
+│      "bio": "60's Hippie-Chick ~ Radio/TV Background, Writer. Love Politics! Satire! RocknRoll! Animal Lover! FunnyRox2!  LiberalDem ;)  #TheResistance  PEACE"
+│    }
+└────────────────────────────────────────
+┌────────────────────────────────────────
+│ ⏰ Time: 0 | 👤 User: 103
+│ ⚡ Action: sign_up
+│ 📄 Info:
+│    {
+│      "name": "user103",
+│      "user_name": null,
+│      "bio": "Auteur du blog #Sensduclient Conférencier #relationclient #experienceclient #tendancesclient 30 ans d'expérience. Ma passion : les belles histoires."
+│    }
+└────────────────────────────────────────
+┌────────────────────────────────────────
+│ ⏰ Time: 0 | 👤 User: 104
+│ ⚡ Action: sign_up
+│ 📄 Info:
+│    {
+│      "name": "user104",
+│      "user_name": null,
+│      "bio": "..."
+│    }
+└────────────────────────────────────────
+┌────────────────────────────────────────
+│ ⏰ Time: 0 | 👤 User: 105
+│ ⚡ Action: sign_up
+│ 📄 Info:
+│    {
+│      "name": "user105",
+│      "user_name": null,
+│      "bio": "Marido, padre de tres hijos, montañero, viajero y empresario. 🇪🇺"
+│    }
+└────────────────────────────────────────
+┌────────────────────────────────────────
+│ ⏰ Time: 0 | 👤 User: 106
+│ ⚡ Action: sign_up
+│ 📄 Info:
+│    {
+│      "name": "user106",
+│      "user_name": null,
+│      "bio": "Middle Bridge Partners invests in emerging companies in DC, NY, SF, IST and more. Investing to build bridges. info@middlebridgepartners.com"
+│    }
+└────────────────────────────────────────
+┌────────────────────────────────────────
+│ ⏰ Time: 0 | 👤 User: 107
+│ ⚡ Action: sign_up
+│ 📄 Info:
+│    {
+│      "name": "user107",
+│      "user_name": null,
+│      "bio": "I'm on Threads as @jma0611"
+│    }
+└────────────────────────────────────────
+┌────────────────────────────────────────
+│ ⏰ Time: 0 | 👤 User: 108
+│ ⚡ Action: sign_up
+│ 📄 Info:
+│    {
+│      "name": "user108",
+│      "user_name": null,
+│      "bio": "views expressed are my personal ones"
+│    }
+└────────────────────────────────────────
+┌────────────────────────────────────────
+│ ⏰ Time: 0 | 👤 User: 109
+│ ⚡ Action: sign_up
+│ 📄 Info:
+│    {
+│      "name": "user109",
+│      "user_name": null,
+│      "bio": "Communications professional, proud Winnipegger, Slurpee connoisseur. Loves Canada, hiking, road trips, exploring new cities, soccer, photography, NYC & shoes."
+│    }
+└────────────────────────────────────────
+┌────────────────────────────────────────
+│ ⏰ Time: 0 | 👤 User: 110
+│ ⚡ Action: sign_up
+│ 📄 Info:
+│    {
+│      "name": "user110",
+│      "user_name": null,
+│      "bio": "I believe in science."
+│    }
+└────────────────────────────────────────
